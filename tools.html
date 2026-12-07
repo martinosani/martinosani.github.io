@@ -14,11 +14,11 @@ description: Open-source security tools I have built for threat intelligence, of
     <a class="entry-title" href="{{ tool.url }}">{{ tool.name }}</a>
     {%- if tool.year %}<span class="entry-meta">{{ tool.year }}</span>{% endif %}
     <p class="entry-summary">{{ tool.summary }}</p>
-    {%- if tool.stack or tool.tags %}
-    <p class="labels">
-      {%- for s in tool.stack %}<span class="label">{{ s }}</span>{% endfor -%}
-      {%- for t in tool.tags %}<span class="label label-topic">{{ t }}</span>{% endfor -%}
-    </p>
+    {%- if tool.stack %}
+    <p class="tool-stack">{{ tool.stack | join: ' · ' }}</p>
+    {%- endif %}
+    {%- if tool.tags %}
+    <p class="labels">{% for t in tool.tags %}<span class="label">{{ t }}</span>{% endfor %}</p>
     {%- endif %}
     <p class="tool-links">
       <a href="{{ tool.url }}">{% if tool.url contains 'github.com' %}GitHub{% else %}Website{% endif %} →</a>
