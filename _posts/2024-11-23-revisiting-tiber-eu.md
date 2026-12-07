@@ -2,12 +2,12 @@
 title: "Revisiting TIBER-EU: Insights and Shared Resources"
 description: "A practical review of the TIBER-EU framework and its role in DORA threat-led penetration testing, with the official resources for each phase."
 tags: [tiber-eu, dora, tlpt, red-teaming, threat-intelligence]
-image: /assets/img/revisiting-tiber-eu/cover.png
+image: /assets/img/revisiting-tiber-eu/cover.jpg
 ---
 
 *Originally published on [LinkedIn](https://www.linkedin.com/pulse/revisiting-tiber-eu-insights-shared-resources-martino-sani-c7kxf/) on November 23, 2024.*
 
-![The three phases of a TIBER-EU test: preparation, testing (targeted threat intelligence and red team test) and closure](/assets/img/revisiting-tiber-eu/cover.png)
+![A shield labelled TIBER-EU Cybersecurity Framework over a dotted map of Europe](/assets/img/revisiting-tiber-eu/cover.jpg)
 
 > **Note:** in February 2025 the ECB published an updated TIBER-EU framework, aligned with the DORA TLPT RTS. The links below point to the current versions of the documents; some have been renamed (for example, the White Team Guidance is now the Control Team Guidance).
 {: .note}
