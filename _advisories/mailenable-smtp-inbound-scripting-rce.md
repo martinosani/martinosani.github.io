@@ -8,7 +8,6 @@ product: MailEnable Standard (SMTP inbound scripting)
 affected: "Versions before 10.63"
 fixed: "10.63 (December 3, 2026)"
 vuln_type: Unauthenticated remote code execution
-severity: Critical
 disclosure: Coordinated
 ---
 
