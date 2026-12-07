@@ -1,0 +1,32 @@
+---
+layout: default
+title: Tools
+permalink: /tools/
+description: Open-source security tools I have built for threat intelligence, offensive security and vulnerability research.
+---
+<h1 class="page-title">Tools</h1>
+<p class="intro">Open-source tools I've built for threat intelligence, offensive security and vulnerability research.</p>
+
+{% if site.data.tools.size > 0 %}
+<ul class="entry-list tool-list">
+  {% for tool in site.data.tools %}
+  <li>
+    <a class="entry-title" href="{{ tool.url }}">{{ tool.name }}</a>
+    {%- if tool.year %}<span class="entry-meta">{{ tool.year }}</span>{% endif %}
+    <p class="entry-summary">{{ tool.summary }}</p>
+    {%- if tool.stack or tool.tags %}
+    <p class="labels">
+      {%- for s in tool.stack %}<span class="label">{{ s }}</span>{% endfor -%}
+      {%- for t in tool.tags %}<span class="label label-topic">{{ t }}</span>{% endfor -%}
+    </p>
+    {%- endif %}
+    <p class="tool-links">
+      <a href="{{ tool.url }}">{% if tool.url contains 'github.com' %}GitHub{% else %}Website{% endif %} →</a>
+      {%- if tool.post %}<a href="{{ tool.post | relative_url }}">Read the write-up →</a>{% endif %}
+    </p>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted">No tools published yet.</p>
+{% endif %}

@@ -269,6 +269,24 @@ tr:last-child td { border-bottom: 0; }
 .entry-meta { display: block; color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
 .entry-summary { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.97rem; }
 
+.tool-list li { padding-bottom: 1.75rem; border-bottom: 1px solid var(--border); }
+.tool-list li:last-child { border-bottom: 0; }
+.tool-list .entry-title { font-size: 1.2rem; }
+.tool-list .entry-meta { display: inline; margin-left: 0.6rem; }
+.tool-list .entry-summary { color: var(--fg); margin-top: 0.4rem; }
+.labels { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 0; }
+.label {
+  font-size: 0.78rem;
+  line-height: 1;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-family: var(--font-mono);
+}
+.label-topic { font-family: var(--font-body); background: var(--code-bg); }
+.tool-links { display: flex; gap: 1.25rem; margin: 0.75rem 0 0; font-size: 0.93rem; }
+
 .section-heading {
   font-size: 0.8rem;
   font-weight: 600;

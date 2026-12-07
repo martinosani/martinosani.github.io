@@ -13,6 +13,7 @@ Personal blog and security advisories, published with GitHub Pages (Jekyll, buil
 | Blog post  | `_posts/YYYY-MM-DD-slug.md`             | `/blog/slug/`               |
 | Advisory   | `_advisories/slug.md`                   | `/advisories/slug/`         |
 | Images     | `assets/img/<slug>/...`                 | `/assets/img/<slug>/...`    |
+| Tool       | add an entry to `_data/tools.yml`       | listed on `/tools/`         |
 | About page | `about.md`                              | `/about/`                   |
 
 Start from the templates in `_templates/` (Jekyll does not publish that folder).

@@ -1,0 +1,21 @@
+# Tools shown on /tools/ (in this order).
+#
+# Fields:
+#   name:     tool name (required)
+#   url:      main link, usually the GitHub repository (required)
+#   summary:  one or two sentences on what it does and who it is for (required)
+#   stack:    languages / main technologies, shown as small labels
+#   tags:     topic labels
+#   year:     year it was first released
+#   post:     optional URL of a blog post about the tool, e.g. /blog/introducing-threat2signal/
+
+- name: Threat2Signal
+  url: https://github.com/martinosani/Threat2Signal
+  summary: >-
+    A cyber threat intelligence pipeline. It ingests advisories from CISA, ACSC, JPCERT/CC, ORKL
+    and Microsoft MSRC, extracts IOCs, MITRE ATT&CK mappings and detection rules (YARA, Sigma,
+    Snort), scores Microsoft CVEs for both defensive urgency and vulnerability-research potential,
+    and serves everything through a web dashboard.
+  stack: [Python, FastAPI, React, SQLite, LLM]
+  tags: [threat intelligence, purple team]
+  year: 2026
