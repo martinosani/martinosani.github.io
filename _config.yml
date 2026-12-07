@@ -43,6 +43,7 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
   hard_wrap: false
+  toc_levels: 2..3          # table of contents ({:toc}) lists only ## and ### headings
 
 plugins:
   - jekyll-feed
