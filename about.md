@@ -13,9 +13,18 @@ My research focuses on Windows internals, exploit development, web and API secur
 the security of AI/LLM applications. I report vulnerabilities through coordinated disclosure
 and publish the advisories here once they are fixed.
 
-Certifications: OSAI, OSCE, OSCP, OPST, eWPT.
+## Certifications
 
-## Recent training
+- Offensive Security AI Red Teamer (OSAI)
+- AWS Certified Cloud Practitioner
+- ISO/IEC 27001:2022 Information Security Management System Auditor / Lead Auditor
+- Offensive Security Certified Expert (OSCE)
+- PRINCE2
+- OSSTMM Professional Security Tester (OPST)
+- Offensive Security Certified Professional (OSCP)
+- Web Application Penetration Tester (eWPT)
+
+## Training
 
 - **Windows Stack Exploit Development**, [Corelan Training](https://www.corelan-training.com/index.php/stack/), BruCON 0x12, 2026.
   Windows x86/x64 stack-based exploitation, by Peter Van Eeckhoutte.
