@@ -16,7 +16,7 @@ description: Security advisories for vulnerabilities I have found and disclosed.
   <li>
     <span class="entry-meta">
       <time datetime="{{ a.date | date_to_xmlschema }}">{{ a.date | date: '%b %-d, %Y' }}</time>
-      {%- if a.cve %} · {{ a.cve | join: ', ' }}{% endif %}
+      {%- if a.cve %} · {{ a.cve | join: ', ' }}{% elsif a.cve_status %} · CVE {{ a.cve_status | downcase }}{% endif %}
       {%- if a.severity %} · <span class="severity severity-{{ a.severity | downcase }}">{{ a.severity }}</span>{% endif %}
     </span>
     <a class="entry-title" href="{{ a.url | relative_url }}">{{ a.title }}</a>

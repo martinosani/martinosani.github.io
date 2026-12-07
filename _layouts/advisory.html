@@ -12,7 +12,8 @@ layout: default
   </header>
 
   <dl class="advisory-facts">
-    {%- if page.cve %}<dt>CVE</dt><dd>{% for id in page.cve %}<a href="https://www.cve.org/CVERecord?id={{ id }}">{{ id }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>{% endif %}
+    {%- if page.cve %}<dt>CVE</dt><dd>{% for id in page.cve %}<a href="https://www.cve.org/CVERecord?id={{ id }}">{{ id }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>{% elsif page.cve_status %}<dt>CVE</dt><dd>{{ page.cve_status }}</dd>{% endif %}
+    {%- if page.disclosure %}<dt>Disclosure</dt><dd>{{ page.disclosure }}</dd>{% endif %}
     {%- if page.vendor %}<dt>Vendor</dt><dd>{{ page.vendor }}</dd>{% endif %}
     {%- if page.product %}<dt>Product</dt><dd>{{ page.product }}</dd>{% endif %}
     {%- if page.affected %}<dt>Affected</dt><dd>{{ page.affected }}</dd>{% endif %}

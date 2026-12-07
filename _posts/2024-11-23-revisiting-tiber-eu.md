@@ -199,7 +199,6 @@ For detailed guidance on structuring and preparing these documents, refer to the
 - [TIBER-EU Guidance for the Test Summary Report][tiber-tsr]
 - [TIBER-EU Attestation Template][tiber-attestation]
 
-<!-- Link targets (reference-style links used above) -->
 [dora]: https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng
 [dora-art26]: https://www.digital-operational-resilience-act.com/Article_26.html
 [rts-tlpt]: https://www.dora-info.eu/rts-tlpt/
