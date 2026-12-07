@@ -1,0 +1,63 @@
+# ---------------------------------------------------------------------------
+# Site settings
+# ---------------------------------------------------------------------------
+title: Martino Sani
+description: Security research, vulnerability advisories and technical notes.
+url: "https://martinosani.it"
+baseurl: ""
+lang: en
+timezone: Europe/Rome
+
+author:
+  name: Martino Sani
+  email: martino.sani@gmail.com
+  linkedin: martino-sani        # linkedin.com/in/<this>
+  github: martinosani
+
+# ---------------------------------------------------------------------------
+# Content
+# ---------------------------------------------------------------------------
+# Blog posts live in _posts/ as YYYY-MM-DD-slug.md and are served at /blog/slug/
+permalink: /blog/:title/
+
+# Advisories live in _advisories/ as <slug>.md and are served at /advisories/slug/
+collections:
+  advisories:
+    output: true
+    permalink: /advisories/:name/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: advisories }
+    values: { layout: advisory }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+# ---------------------------------------------------------------------------
+# Build (all of this is supported by the GitHub Pages built-in builder)
+# ---------------------------------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+  collections:
+    advisories:
+      path: advisories/feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache

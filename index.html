@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<p class="intro">{{ site.description }}</p>
+
+<h2 class="section-heading">Blog</h2>
+{% if site.posts.size > 0 %}
+<ul class="entry-list">
+  {% for post in site.posts %}
+  <li>
+    <span class="entry-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time></span>
+    <a class="entry-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {% if post.description %}<p class="entry-summary">{{ post.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted">No posts yet.</p>
+{% endif %}

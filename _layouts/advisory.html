@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<article class="post advisory">
+  <header class="post-header">
+    <p class="eyebrow">Security advisory{% if page.advisory_id %} · {{ page.advisory_id }}{% endif %}</p>
+    <h1 class="page-title">{{ page.title }}</h1>
+    <p class="post-meta">
+      Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+      {%- if page.last_modified_at %} · Updated {{ page.last_modified_at | date: '%B %-d, %Y' }}{% endif %}
+    </p>
+  </header>
+
+  <dl class="advisory-facts">
+    {%- if page.cve %}<dt>CVE</dt><dd>{% for id in page.cve %}<a href="https://www.cve.org/CVERecord?id={{ id }}">{{ id }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>{% endif %}
+    {%- if page.vendor %}<dt>Vendor</dt><dd>{{ page.vendor }}</dd>{% endif %}
+    {%- if page.product %}<dt>Product</dt><dd>{{ page.product }}</dd>{% endif %}
+    {%- if page.affected %}<dt>Affected</dt><dd>{{ page.affected }}</dd>{% endif %}
+    {%- if page.fixed %}<dt>Fixed in</dt><dd>{{ page.fixed }}</dd>{% endif %}
+    {%- if page.vuln_type %}<dt>Type</dt><dd>{{ page.vuln_type }}{% if page.cwe %} (<a href="https://cwe.mitre.org/data/definitions/{{ page.cwe | remove: 'CWE-' }}.html">{{ page.cwe }}</a>){% endif %}</dd>{% endif %}
+    {%- if page.severity %}<dt>Severity</dt><dd><span class="severity severity-{{ page.severity | downcase }}">{{ page.severity }}</span>{% if page.cvss %} · CVSS {{ page.cvss }}{% endif %}</dd>{% endif %}
+    {%- if page.cvss_vector %}<dt>Vector</dt><dd><code>{{ page.cvss_vector }}</code></dd>{% endif %}
+  </dl>
+
+  <div class="content">
+    {{ content }}
+  </div>
+</article>

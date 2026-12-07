@@ -1,0 +1,29 @@
+---
+layout: default
+title: Advisories
+permalink: /advisories/
+description: Security advisories for vulnerabilities I have found and disclosed.
+---
+<h1 class="page-title">Advisories</h1>
+<p class="intro">Vulnerabilities I have found and reported through coordinated disclosure.
+  Each advisory is published once a fix is available or the disclosure deadline has passed.
+  <a href="{{ '/advisories/feed.xml' | relative_url }}">Feed</a>.</p>
+
+{% assign advisories = site.advisories | sort: 'date' | reverse %}
+{% if advisories.size > 0 %}
+<ul class="entry-list">
+  {% for a in advisories %}
+  <li>
+    <span class="entry-meta">
+      <time datetime="{{ a.date | date_to_xmlschema }}">{{ a.date | date: '%b %-d, %Y' }}</time>
+      {%- if a.cve %} · {{ a.cve | join: ', ' }}{% endif %}
+      {%- if a.severity %} · <span class="severity severity-{{ a.severity | downcase }}">{{ a.severity }}</span>{% endif %}
+    </span>
+    <a class="entry-title" href="{{ a.url | relative_url }}">{{ a.title }}</a>
+    {% if a.description %}<p class="entry-summary">{{ a.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted">No advisories published yet.</p>
+{% endif %}

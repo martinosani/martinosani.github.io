@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.collection == 'posts' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/advisories/' | relative_url }}"{% if page.url == '/advisories/' or page.collection == 'advisories' %} aria-current="page"{% endif %}>Advisories</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>

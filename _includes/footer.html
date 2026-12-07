@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; {{ 'now' | date: '%Y' }} {{ site.author.name }}</span>
+    <span class="footer-links">
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me noopener">LinkedIn</a>
+      <a href="https://github.com/{{ site.author.github }}" rel="me noopener">GitHub</a>
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </span>
+  </div>
+</footer>
