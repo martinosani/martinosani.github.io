@@ -49,11 +49,31 @@ assessment.
 
 ## The exam
 
-The exam has two parts: **24 hours for the assessment, then 24 hours to write the report.**
+The exam has two parts: **a 24-hour proctored assessment, then 24 hours to write the report.**
+The official [OSAI Exam Guide](https://help.offsec.com/hc/en-us/articles/46593096734612-OSAI-Exam-Guide)
+covers the rules, the scoring and what you are allowed to use.
 
-My assessment was a game of two halves. I had 65 points within the first two hours. The last 15
-points came only **30 minutes before the end**. If you are stuck for most of the exam, it is not
-over until it is over.
+**Using AI during the exam is allowed, and OffSec actually encourages it.** I have heard of only
+one person who took it without AI. In my opinion, without AI the exam is a real challenge in the 24
+hours you have.
+
+My assessment was a game of two halves. Most of my points came early, and then I was stuck at
+**70 points, just short of the 75 needed to pass**, until **30 minutes before the end**. Only then
+did the last 15 points arrive, for a final score of 85. If you are stuck for most of the exam, it is
+not over until it is over.
+
+## Lessons learned
+
+A few general lessons I would pass on to anyone preparing:
+
+1. **Enumeration is key.** AI systems are new, but this old rule still holds: the more you know
+   about the environment, the shorter the path to the next foothold.
+2. **Use strict loot management.** Track where each item was found and where you tested it
+   afterwards. When you are tired and short on time, knowing what you have already tried, and
+   where, saves hours.
+3. **If you want to use AI during the exam, build your agent in the course labs.** The exam is not
+   the place to set up your tooling. Build it, break it and tune it while working through the
+   course, so that on exam day it is something you already trust.
 
 ## Should you take it?
 
