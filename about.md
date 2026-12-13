@@ -36,4 +36,5 @@ and publish the advisories here once they are fixed.
 - LinkedIn: [linkedin.com/in/{{ site.author.linkedin }}](https://www.linkedin.com/in/{{ site.author.linkedin }}/)
 - Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 - GitHub: [github.com/{{ site.author.github }}](https://github.com/{{ site.author.github }})
+- HackerOne: [hackerone.com/{{ site.author.hackerone }}](https://hackerone.com/{{ site.author.hackerone }}?type=user)
 
