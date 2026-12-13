@@ -14,7 +14,7 @@ The short version: **if you want to do AI red teaming, it is worth it.** If you 
 and agentic systems are architected, start somewhere else.
 
 ## Why I took it
-
+ 
 AI is changing the security landscape on both sides. Attackers are using it to scale and speed up
 their work, while defenders are deploying LLMs, RAG pipelines and agents that bring a whole new
 attack surface with them. Most of what's available on attacking these systems is scattered across
