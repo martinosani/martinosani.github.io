@@ -15,7 +15,7 @@ and publish the advisories here once they are fixed.
 
 ## Certifications
 
-- Offensive Security AI Red Teamer (OSAI)
+- OffSec Advanced AI Red Teaming (OSAI)
 - AWS Certified Cloud Practitioner
 - ISO/IEC 27001:2022 Information Security Management System Auditor / Lead Auditor
 - Offensive Security Certified Expert (OSCE)

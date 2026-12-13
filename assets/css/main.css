@@ -168,6 +168,8 @@ blockquote {
 }
 
 img, video { max-width: 100%; height: auto; border-radius: 4px; }
+/* Centred image:  ![alt](/path.png){: .center width="180"} */
+img.center { display: block; margin-left: auto; margin-right: auto; }
 
 figure { margin-left: 0; margin-right: 0; }
 figcaption, .caption {
