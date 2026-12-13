@@ -1,5 +1,5 @@
 ---
-title: "My OSAI Experience: the OffSec AI Red Teamer Course and Exam"
+title: "My OSAI Experience: OffSec's AI-300 Course and Exam"
 description: "A short review of OffSec's OSAI: a course squarely focused on attacking AI systems, a 24-hour exam that went down to the last half hour, and who I think it is for."
 tags: [offsec, osai, ai-security, llm-red-teaming, certifications]
 image: /assets/img/osai-course-and-exam-experience/cover.jpg
@@ -7,25 +7,26 @@ image: /assets/img/osai-course-and-exam-experience/cover.jpg
 
 ![OffSec OSAI certification badge](/assets/img/osai-course-and-exam-experience/OSAI-logo.png){: .center width="180"}
 
-On August 17, 2026 I received my OffSec AI Red Teamer (OSAI) certification. This is a
+On August 17, 2026, I received my OffSec AI Red Teamer (OSAI) certification. This is a
 short write-up of how the course and the exam went, and who I think should take it.
 
 The short version: **if you want to do AI red teaming, it is worth it.** If you are after how AI
 and agentic systems are architected, start somewhere else.
 
 ## Why I took it
- 
+
 AI is changing the security landscape on both sides. Attackers are using it to scale and speed up
 their work, while defenders are deploying LLMs, RAG pipelines and agents that bring a whole new
 attack surface with them. Most of what's available on attacking these systems is scattered across
 papers, blog posts and CTF write-ups.
 
 What drew me to OSAI is that it turns this into **a well-defined study path**: structured
-material, a lab to practise in, and at the end **a certification the market recognises**.
+material, a lab to practice in, and at the end **a certification the market recognizes**.
 
 ## The course
 
-The content is interesting, and it is **very focused on the offensive side**. That is the point of
+The course is [AI-300: Advanced AI Red Teaming](https://www.offsec.com/courses/ai-300/). The content
+is interesting, and it is **very focused on the offensive side**. That is the point of
 the course, but it also means there is very little about the architecture of AI, LLM and agentic
 systems: you learn how to attack them much more than how they are built.
 
@@ -69,7 +70,7 @@ A few general lessons I would pass on to anyone preparing:
 1. **Enumeration is key.** AI systems are new, but this old rule still holds: the more you know
    about the environment, the shorter the path to the next foothold.
 2. **Use strict loot management.** Track where each item was found and where you tested it
-   afterwards. When you are tired and short on time, knowing what you have already tried, and
+   afterward. When you are tired and short on time, knowing what you have already tried, and
    where, saves hours.
 3. **If you want to use AI during the exam, build your agent in the course labs.** The exam is not
    the place to set up your tooling. Build it, break it and tune it while working through the
