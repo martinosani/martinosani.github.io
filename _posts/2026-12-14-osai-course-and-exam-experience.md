@@ -1,22 +1,17 @@
 ---
-title: "My OSAI Experience: OffSec's Advanced AI Red Teaming Course and Exam"
+title: "My OSAI Experience: the OffSec AI Red Teamer Course and Exam"
 description: "A short review of OffSec's OSAI: a course squarely focused on attacking AI systems, a 24-hour exam that went down to the last half hour, and who I think it is for."
 tags: [offsec, osai, ai-security, llm-red-teaming, certifications]
-image: /assets/img/osai-course-and-exam-experience/cover.jpg   # social preview only (badge on a dark background), not shown in the post
-# TODO: remove this line when the content is in, or the post stays hidden on the live site.
-published: false
+image: /assets/img/osai-course-and-exam-experience/cover.jpg
 ---
 
 ![OffSec OSAI certification badge](/assets/img/osai-course-and-exam-experience/OSAI-logo.png){: .center width="180"}
 
-On August 17, 2026 I received my OffSec Advanced AI Red Teaming (OSAI) certification. This is a
+On August 17, 2026 I received my OffSec AI Red Teamer (OSAI) certification. This is a
 short write-up of how the course and the exam went, and who I think should take it.
 
 The short version: **if you want to do AI red teaming, it is worth it.** If you are after how AI
 and agentic systems are architected, start somewhere else.
-
-<!-- Exam reminder: OffSec's exam rules forbid sharing exam content. Keep exam talk to format,
-     logistics, time management and how it felt; no targets, flags, vulnerabilities or solutions. -->
 
 ## Why I took it
 
