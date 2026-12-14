@@ -31,6 +31,7 @@ Technical details will be published at a later date, to give administrators time
 
 | Date       | Event                                                        |
 |------------|--------------------------------------------------------------|
+| 2026-11-07 | Vendor notification                                          |
 | 2026-12-03 | MailEnable 10.63 released with the fix, crediting the report |
 | 2026-12-07 | Advisory published                                           |
 
