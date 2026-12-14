@@ -16,9 +16,8 @@ and agentic systems are architected, start somewhere else.
 ## Why I took it
 
 AI is changing the security landscape on both sides. Attackers are using it to scale and speed up
-their work, while defenders are deploying LLMs, RAG pipelines and agents that bring a whole new
-attack surface with them. Most of what's available on attacking these systems is scattered across
-papers, blog posts and CTF write-ups.
+their work, while defenders are using it to protect their infrastructure. Most of what's available
+on attacking AI systems is scattered across papers, blog posts and CTF write-ups.
 
 What drew me to OSAI is that it turns this into **a well-defined study path**: structured
 material, a lab to practice in, and at the end **a certification the market recognizes**.
