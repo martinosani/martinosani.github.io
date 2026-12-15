@@ -344,6 +344,20 @@ tr:last-child td { border-bottom: 0; }
 .severity-medium   { color: var(--sev-medium); }
 .severity-low      { color: var(--sev-low); }
 
+/* --- Wide screens: code blocks break out of the text column --------------
+   Prose stays at --measure (~75 characters a line); code listings extend
+   9rem past each side (~115 monospace characters) when the window has room.
+   66rem = 41.5rem text + 2 x 9rem breakout + side padding and some air. */
+
+@media (min-width: 66rem) {
+  .content div.highlighter-rouge,
+  .content figure.highlight,
+  .content > pre {
+    margin-left: -9rem;
+    margin-right: -9rem;
+  }
+}
+
 /* --- Small screens ------------------------------------------------------- */
 
 @media (max-width: 34rem) {
