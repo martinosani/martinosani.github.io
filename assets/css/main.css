@@ -358,6 +358,16 @@ tr:last-child td { border-bottom: 0; }
   }
 }
 
+/* Large screens: ~140 monospace characters, enough for full Ghidra listings. */
+@media (min-width: 80rem) {
+  .content div.highlighter-rouge,
+  .content figure.highlight,
+  .content > pre {
+    margin-left: -15rem;
+    margin-right: -15rem;
+  }
+}
+
 /* --- Small screens ------------------------------------------------------- */
 
 @media (max-width: 34rem) {
