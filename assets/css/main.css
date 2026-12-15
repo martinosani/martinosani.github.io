@@ -33,7 +33,7 @@
   --font-mono: ui-monospace, "Cascadia Code", "SF Mono", "JetBrains Mono", Menlo,
     Consolas, "Liberation Mono", monospace;
 
-  --measure: 44rem;
+  --measure: 50rem;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -345,26 +345,26 @@ tr:last-child td { border-bottom: 0; }
 .severity-low      { color: var(--sev-low); }
 
 /* --- Wide screens: code blocks break out of the text column --------------
-   Prose stays at --measure (~75 characters a line); code listings extend
-   9rem past each side (~115 monospace characters) when the window has room.
-   66rem = 41.5rem text + 2 x 9rem breakout + side padding and some air. */
+   Prose stays at --measure (47.5rem of text, ~85 characters a line); code
+   listings extend past each side when the window has room.
+   64rem: 6rem each side, 59.5rem of code (~110 monospace characters).
+   76rem: 12rem each side, 71.5rem of code (~140, full Ghidra listings). */
 
-@media (min-width: 66rem) {
+@media (min-width: 64rem) {
   .content div.highlighter-rouge,
   .content figure.highlight,
   .content > pre {
-    margin-left: -9rem;
-    margin-right: -9rem;
+    margin-left: -6rem;
+    margin-right: -6rem;
   }
 }
 
-/* Large screens: ~140 monospace characters, enough for full Ghidra listings. */
-@media (min-width: 80rem) {
+@media (min-width: 76rem) {
   .content div.highlighter-rouge,
   .content figure.highlight,
   .content > pre {
-    margin-left: -15rem;
-    margin-right: -15rem;
+    margin-left: -12rem;
+    margin-right: -12rem;
   }
 }
 
