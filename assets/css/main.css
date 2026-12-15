@@ -344,30 +344,6 @@ tr:last-child td { border-bottom: 0; }
 .severity-medium   { color: var(--sev-medium); }
 .severity-low      { color: var(--sev-low); }
 
-/* --- Wide screens: code blocks break out of the text column --------------
-   Prose stays at --measure (47.5rem of text, ~85 characters a line); code
-   listings extend past each side when the window has room.
-   64rem: 6rem each side, 59.5rem of code (~110 monospace characters).
-   76rem: 12rem each side, 71.5rem of code (~140, full Ghidra listings). */
-
-@media (min-width: 64rem) {
-  .content div.highlighter-rouge,
-  .content figure.highlight,
-  .content > pre {
-    margin-left: -6rem;
-    margin-right: -6rem;
-  }
-}
-
-@media (min-width: 76rem) {
-  .content div.highlighter-rouge,
-  .content figure.highlight,
-  .content > pre {
-    margin-left: -12rem;
-    margin-right: -12rem;
-  }
-}
-
 /* --- Small screens ------------------------------------------------------- */
 
 @media (max-width: 34rem) {
