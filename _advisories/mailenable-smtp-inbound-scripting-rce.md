@@ -25,7 +25,8 @@ Upgrade MailEnable to version 10.63 or later.
 
 ## Technical details
 
-Technical details will be published at a later date, to give administrators time to upgrade.
+The full technical write-up, covering root cause, exploitation and affected configurations, is in the blog post
+[One byte before the quote: unauthenticated RCE in MailEnable's SMTP inbound scripting](/blog/mailenable-one-byte-before-the-quote/).
 
 ## Disclosure timeline
 
@@ -34,6 +35,7 @@ Technical details will be published at a later date, to give administrators time
 | 2026-11-07 | Vendor notification                                          |
 | 2026-12-03 | MailEnable 10.63 released with the fix, crediting the report |
 | 2026-12-07 | Advisory published                                           |
+| 2026-12-15 | Technical details published                                  |
 
 ## References
 
